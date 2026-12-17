@@ -70,6 +70,22 @@ Copy rotation and/or translation of bones chain from one animation sequence to a
 
 See [video](https://www.youtube.com/watch?v=bMiUPFiT0bU).
 
+## Copy Bones Local Space
+
+## Set Root Bone Transform
+
+Modify position/rotation/scale of the root bone and either preserve body itself in component space or move it with the root. Only for animations with non-animated root bone.
+
+See [video](https://www.youtube.com/watch?v=g7qLotlGsfs).
+
+## Filter Bone Tracks
+
+Remove bone animation tracks without useful keyframes. Important for optimization of animation, expecially for heavy skeletons like metahuman.
+
+## Reset Bones Scale
+
+Set scale of all bones in animation sequence to 1.
+
 ## To Do
 
 - remove root motion;
