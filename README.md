@@ -60,31 +60,47 @@ See [video](https://youtu.be/h1-_l7RE4U4).
 
 Add some local rotation to fingers.
 
-## Torso Offset (Animation Modifier)
+### Torso Offset (Animation Modifier)
 
 Leg IK modifier. Add some vertical offset of pelvis bone, but preserve feet locations.
 
-## Copy Bones Local Space
+### Copy Bones Local Space
 
 Copy rotation and/or translation of bones chain from one animation sequence to another. The simpliest case: copy hand pose.
 
 See [video](https://www.youtube.com/watch?v=bMiUPFiT0bU).
 
-## Copy Bones Local Space
+### Copy Bones Local Space
 
-## Set Root Bone Transform
+### Set Root Bone Transform
 
 Modify position/rotation/scale of the root bone and either preserve body itself in component space or move it with the root. Only for animations with non-animated root bone.
 
 See [video](https://www.youtube.com/watch?v=g7qLotlGsfs).
 
-## Filter Bone Tracks
+### Filter Bone Tracks
 
 Remove bone animation tracks without useful keyframes. Important for optimization of animation, expecially for heavy skeletons like metahuman.
 
-## Reset Bones Scale
+3## Reset Bones Scale
 
 Set scale of all bones in animation sequence to 1.
+
+## Build
+
+```
+rem UE_VERSION: set this to your Unreal Engine version, e.g. 5.9, and it is substituted into the engine path below.
+set UE_VERSION=5.9
+
+rem BUILD_ROOT: path to the engine's BatchFiles folder; change it if the engine is installed in a non-standard location.
+set BUILD_ROOT=C:/Program Files/Epic Games/UE_%UE_VERSION%/Engine/Build/BatchFiles
+
+rem PLUGIN_ROOT: set this to the path of your plugin folder (defaults to the current directory via %%cd%%).
+set PLUGIN_ROOT=%cd%
+
+cd "%BUILD_ROOT%"
+RunUAT.bat BuildPlugin -Plugin="%PLUGIN_ROOT%/FreeAnimHelpers/FreeAnimHelpers.uplugin" -Package="%PLUGIN_ROOT%/Build/FreeAnimHelpers" -Rocket
+```
 
 ## To Do
 
